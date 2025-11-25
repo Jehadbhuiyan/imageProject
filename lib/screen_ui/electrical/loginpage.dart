@@ -19,7 +19,7 @@ class _LoginpageState extends State<Loginpage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ScreenBackground(
+      body: loginBaground(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [

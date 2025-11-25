@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-class ScreenBackground extends StatelessWidget {
-  const ScreenBackground({super.key, required this.child});
+class loginBaground extends StatelessWidget {
+  const loginBaground({super.key, required this.child});
 
   final Widget child;
 
@@ -18,3 +18,26 @@ class ScreenBackground extends StatelessWidget {
     );
   }
 }
+
+
+class registationBagraund extends StatelessWidget {
+  const registationBagraund({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(
+      children: [
+        Image.asset('assets/image/rajister.jpg',
+          width: double.maxFinite,
+          height: double.maxFinite,
+          fit: BoxFit.cover,
+        ),
+        SafeArea(child: child),
+      ],
+    );
+  }
+}
+
+

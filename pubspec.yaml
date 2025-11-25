@@ -45,6 +45,9 @@ dependencies:
   supabase_flutter: ^2.10.3
   syncfusion_flutter_pdfviewer: ^31.2.4
   calendar_date_picker2: ^2.0.1
+  email_validator: ^3.0.0
+  cached_network_image: ^3.4.1
+
 
 dev_dependencies:
   flutter_test:

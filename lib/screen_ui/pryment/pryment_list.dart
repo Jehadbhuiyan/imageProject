@@ -36,43 +36,43 @@ class _PrymentListState extends State<PrymentList> {
                   Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '১। বেতন',),
                 semesterNam(ontap: (){
-              //    Navigator.push(context, MaterialPageRoute(builder: (context)=> SecondSemester()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '২। ভর্তি ফি/ছাড়পত্র ফ্রি',),
                 semesterNam(ontap: (){
-               //   Navigator.push(context, MaterialPageRoute(builder: (context)=> therdSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৩। বিলম্ব ফি',),
                 semesterNam(ontap: (){
-              //    Navigator.push(context, MaterialPageRoute(builder: (context)=> fourthSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৪। সেমিস্টার ফি/উন্নয়ন ফি',),
                 semesterNam(ontap: (){
-              //    Navigator.push(context, MaterialPageRoute(builder: (context)=> fiveSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৫। রেজিস্ট্রেশন ফি',),
                 semesterNam(ontap: (){
-              //    Navigator.push(context, MaterialPageRoute(builder: (context)=> sixSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৬। ফরম ফিলাপ ফি',),
                 semesterNam(ontap: (){
-               //   Navigator.push(context, MaterialPageRoute(builder: (context)=> sevenSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৭। ফিল্ড ট্রেনিং ফি',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৮। আইডি কার্ড ফি',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '৯। লাইব্রেরী ফি ',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '১০। ভর্তি ফরম',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '১১। প্রশংসা পত্র ফি',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '১২। মধ্য পর্ব/টেস্ট পরীক্ষা ফি',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '১৩। নম্বর পত্র ফি ',),
                 semesterNam(ontap: (){
-                  //   Navigator.push(context, MaterialPageRoute(builder: (context)=> eightSemesterStudent()));
+                  Navigator.push(context, MaterialPageRoute(builder: (context)=> SelectWellat('jeahd')));
                 }, semister: '১৪। বিবিধ',),
               ],
             ),
